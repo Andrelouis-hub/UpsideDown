@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>UpsideDown | Umor și sarcasm despre viață</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <h1>🌀 UpsideDown</h1>
+    <nav>
+      <a href="index.html">Acasă</a>
+      <a href="articles.html">Articole</a>
+      <a href="about.html">Despre</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h2>Viața e serioasă. Blogul ăsta... nu prea.</h2>
+    <p>Umor, sarcasm și reflecții despre haosul cotidian.</p>
+  </section>
+
+  <main>
+    <article class="preview">
+      <h3><a href="posts/viata-mea-productiva.html">Viața mea productivă (în teorie)</a></h3>
+      <p>Se spune că succesul începe la ora 5 dimineața. Perfect, atunci eu sunt la a patra alarmă...</p>
+    </article>
+  </main>
+
+  <footer>
+    <p>© 2025 UpsideDown – Scris cu sarcasm și o cafea rece.</p>
+  </footer>
+</body>
+</html>
